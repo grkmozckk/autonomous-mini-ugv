@@ -42,9 +42,9 @@ Aşağıdaki dokümanlar hazırlanmış ve GitHub repository'ye eklenmiş olmal�
 - [x] Repository yapısı oluşturuldu
 - [x] README oluşturuldu
 - [x] ROADMAP oluşturuldu
-- [ ] REQUIREMENTS oluşturuldu
-- [ ] Labs dokümantasyonu oluşturuldu
-- [ ] Stage 0 commit'i oluşturuldu
+- [x] REQUIREMENTS oluşturuldu
+- [x] Labs dokümantasyonu oluşturuldu
+- [x] Stage 0 commit'i oluşturuldu
 
 ## Milestone
 

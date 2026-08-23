@@ -3,7 +3,7 @@
 Elektronik, gömülü sistemler, robotik, haberleşme, otonomi, bilgisayarlı görü ve sistem entegrasyonu konularını uygulamalı olarak öğrenmek amacıyla geliştirilen modüler bir **Otonom Mini İnsansız Kara Aracı (UGV)** projesidir.
 
 > **Mevcut Sürüm:** v0.1 — Proje Tanımlama  
-> **Mevcut Aşama:** Aşama 0 — Proje Kurulumu ve Sistem Tanımlama
+> **Mevcut Aşama:** Aşama 1 — Elektrik ve Elektronik Temelleri
 
 ---
 
